@@ -1,0 +1,172 @@
+:root {
+  color-scheme: dark;
+  --bg: #131417;
+  --card: #1b1c20;
+  --text: #eceef2;
+  --muted: #a2a7b1;
+  --line: #2b2d33;
+  --accent: #e2553a;
+  --accent-soft: #ffb25c;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at 50% 0%, #1c1d22 0%, var(--bg) 60%);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.68;
+  font-size: 16px;
+}
+
+main {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 48px 22px 72px;
+}
+
+header.site {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 40px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.brand .dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: linear-gradient(145deg, #e2553a, #a8221b);
+  box-shadow: 0 0 0 3px rgba(226, 85, 58, 0.18);
+}
+
+nav a {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 14px;
+  margin-left: 18px;
+}
+
+nav a:hover,
+nav a[aria-current="page"] {
+  color: var(--text);
+}
+
+h1 {
+  font-size: 32px;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  margin: 0 0 8px;
+}
+
+.updated {
+  color: var(--muted);
+  font-size: 14px;
+  margin: 0 0 30px;
+}
+
+h2 {
+  font-size: 19px;
+  margin: 34px 0 10px;
+  letter-spacing: -0.01em;
+}
+
+p,
+li {
+  color: var(--text);
+}
+
+p {
+  margin: 0 0 14px;
+}
+
+ul {
+  margin: 0 0 16px;
+  padding-left: 22px;
+}
+
+li {
+  margin-bottom: 10px;
+}
+
+li strong {
+  color: #ffffff;
+}
+
+.summary {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--accent);
+  border-radius: 12px;
+  padding: 16px 18px;
+  margin: 0 0 8px;
+}
+
+a {
+  color: var(--accent-soft);
+}
+
+a:hover {
+  color: #ffd08f;
+}
+
+footer.site {
+  margin-top: 48px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 14px;
+}
+
+footer.site a {
+  color: var(--muted);
+}
+
+footer.site a:hover {
+  color: var(--text);
+}
+
+.faq-item {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 16px 18px;
+  margin: 0 0 12px;
+}
+
+.faq-item h2 {
+  margin: 0 0 6px;
+  font-size: 17px;
+}
+
+.faq-item p:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 520px) {
+  main {
+    padding: 32px 18px 56px;
+  }
+
+  h1 {
+    font-size: 27px;
+  }
+}
